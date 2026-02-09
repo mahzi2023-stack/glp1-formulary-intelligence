@@ -1,0 +1,46 @@
+{
+  "total_records": 27,
+  "unique_plans": 6,
+  "by_product": {
+    "Wegovy": {
+      "total_plans": 6,
+      "avg_access_score": 56.875,
+      "pa_rate": 75.0,
+      "st_rate": 25.0
+    },
+    "Ozempic": {
+      "total_plans": 6,
+      "avg_access_score": 77.14285714285714,
+      "pa_rate": 14.285714285714285,
+      "st_rate": 28.57142857142857
+    },
+    "Zepbound": {
+      "total_plans": 6,
+      "avg_access_score": 26.666666666666668,
+      "pa_rate": 100.0,
+      "st_rate": 83.33333333333334
+    },
+    "Mounjaro": {
+      "total_plans": 6,
+      "avg_access_score": 55.833333333333336,
+      "pa_rate": 66.66666666666666,
+      "st_rate": 50.0
+    }
+  },
+  "by_indication": {},
+  "by_molecule": {},
+  "administrative_friction": {
+    "prior_auth_pct": 62.96296296296296,
+    "step_therapy_pct": 44.44444444444444,
+    "quantity_limit_pct": 92.5925925925926
+  },
+  "tier_distribution": {
+    "3": 13,
+    "2": 6,
+    "4": 5,
+    "ST": 1,
+    "1": 1,
+    "Specialty": 1
+  },
+  "average_access_score": 55.18518518518518
+}
